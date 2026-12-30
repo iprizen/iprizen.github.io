@@ -18,3 +18,14 @@ Bilingual (EN / KR) evening loops, seasonal festivals, and practical guides.
 *2026-12-26 · EN / KR Bilingual Guide*
 
 How to survive sub-zero Seoul in style with ₩1,000 ice skating, 1.2 km of glowing hanji lanterns, and a royal palace gate moonlighting as a giant movie screen.
+
+
+---
+
+[![2027 Bosingak New Year's Eve transit map](/assets/bosingak_2027_transit_map.png)](/posts/bosingak-new-years-eve-2027.html)
+
+**[2027 Bosingak New Year’s Eve Bell-Ringing](/posts/bosingak-new-years-eve-2027.html)**
+
+*2026-12-30 · EN / KR Bilingual Guide*
+
+Countdown schedule, late-night transit map, cold-weather survival tips, and livestream guide for the 2027 Bosingak Bell-Ringing ceremony in Seoul.
