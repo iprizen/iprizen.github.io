@@ -11,6 +11,15 @@ Bilingual (EN / KR) evening loops, seasonal festivals, and practical guides.
 
 ## Featured Guide
 
+[![2027 Korea Travel Guide overview](/assets/korea_2027_hero_overview.png)](/posts/korea-travel-guide-2027.html)
+
+**[2027 Korea Travel Guide: 6 Things That Actually Changed](/posts/korea-travel-guide-2027.html)**
+
+*2027-01-01*
+
+Updated 2027 rules on airline power banks, Namsan Tower's renovation, K-ETA exemption and e-Arrival Card, Climate Card math, tax refunds, Korea Grand Sale, and 10 long weekends.
+
+
 [![Downtown Seoul Winter Festival evening loop](https://iprizen.github.io/assets/seoul_winter_route.png)](https://iprizen.github.io/posts/seoul-winter-festival-2026.html)
 
 **[Seoul Just Turned Its Freezing Downtown Into a Free 52-Day Light Show — Here’s the Ultimate Evening Loop](https://iprizen.github.io/posts/seoul-winter-festival-2026.html)**
